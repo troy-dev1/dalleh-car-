@@ -1,0 +1,6 @@
+{
+  "name": "بوابة دلة لتنسيق التدريب",
+  "description": "منصة مخصصة لتنسيق مواعيد تدريب قيادة السيارات بمدارس دلة لتعليم القيادة بكافة مناطق المملكة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

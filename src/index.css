@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", sans-serif;
+  --color-dallah-green: #004b23;
+  --color-dallah-gold: #fdb813;
+  --color-dallah-dark: #122119;
+  --color-bg-light: #f8f9fa;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-light);
+  direction: rtl;
+  color: #1a1a1a;
+}
+
+/* Hide scrollbar for Chrome, Safari, Opera, Firefox, IE and Edge */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
